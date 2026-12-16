@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有栖正在看着你 · V5 交互预览</title>
+<link rel="stylesheet" href="Arisu-V5/live/stage.css">
+<link rel="stylesheet" href="preview/control.css">
+</head><body data-preview="yes">
+<canvas id="art" aria-label="将光标停在照井有栖脸旁，或轻点她的额头。"></canvas>
+<canvas id="cursor" aria-hidden="true"></canvas>
+<button id="switch" type="button" aria-label="打开预览设置" aria-controls="controls" aria-expanded="false" title="预览设置 · M">
+<svg viewBox="0 0 32 24" aria-hidden="true"><path d="M2 12Q15 -4 30 12Q16 28 2 12Z"/><circle cx="16" cy="12" r="5.4"/><circle cx="17.7" cy="10.4" r="1.8" class="shine"/></svg><span>预览设置</span>
+</button>
+<section id="controls" aria-label="壁纸预览设置" hidden>
+<header><div><span class="line">ARISU　/　V5</span><h1>有栖正在看着你</h1></div>
+<button id="close" aria-label="关闭设置" title="关闭设置 · M"><svg viewBox="0 0 24 24"><path d="M6 6L18 18 M18 6L6 18"/></svg></button></header>
+<p id="hint">在脸旁停留片刻，或轻点额头。试试左上角的笔记本和右下角的纸飞机。</p>
+<div class="actions">
+<button id="demo"><svg viewBox="0 0 24 24"><path d="M6 4L19 12L6 20Z"/></svg><span>循环演示</span><kbd>D</kbd></button>
+<button id="pause"><span>暂停</span><kbd>空格</kbd></button>
+<button id="screen" title="全屏 · F" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M4 10V4H10 M14 4H20V10 M20 14V20H14 M10 20H4V14"/></svg></button>
+</div>
+<fieldset id="inputs">
+<label for="motion"><span>人物动作</span><output id="pctA">100%</output></label>
+<input id="motion" type="range" min="0" max="125" value="100">
+<label for="environment"><span>背景动态</span><output id="pctB">85%</output></label>
+<input id="environment" type="range" min="0" max="120" value="85">
+<div class="select"><label for="fps">帧率上限</label><select id="fps" aria-label="帧率上限">
+<option>60</option><option>48</option><option>30</option><option>24</option><option>15</option>
+</select></div>
+<label class="eye">视线与点击互动<input type="checkbox" role="switch" id="mouse" checked></label>
+</fieldset>
+<footer><span id="size">本地绘制中…</span><button id="reset">恢复默认</button></footer>
+</section>
+<p id="error" role="alert">加载失败。请检查工程是否已完整解压，或使用新版 Edge / Chrome 打开。</p>
+<script src="Arisu-V5/art/ink.js"></script>
+<script src="Arisu-V5/art/face.js"></script>
+<script src="Arisu-V5/art/hair.js"></script>
+<script src="Arisu-V5/art/hands.js"></script>
+<script src="Arisu-V5/art/sailor.js"></script>
+<script src="Arisu-V5/art/objects.js"></script>
+<script src="Arisu-V5/art/type.js"></script>
+<script src="Arisu-V5/art/school.js"></script>
+<script src="Arisu-V5/live/plates.js"></script>
+<script src="Arisu-V5/live/rig.js"></script>
+<script src="Arisu-V5/live/fibres.js"></script>
+<script src="Arisu-V5/live/actor.js"></script>
+<script src="Arisu-V5/live/render.js"></script>
+<script src="Arisu-V5/live/main.js"></script>
+<script src="Arisu-V5/cache/plates.js"></script>
+<script src="preview/reel.js"></script>
+<script src="preview/control.js"></script>
+</body></html>

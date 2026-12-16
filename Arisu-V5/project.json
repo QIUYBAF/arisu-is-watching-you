@@ -1,0 +1,74 @@
+{
+  "title": "有栖正在看着你｜照井有栖 · 4K 互动壁纸 | Arisu Is Watching You",
+  "description": "照井有栖正在看着你。先动一动鼠标，再把它停在她脸旁。试试轻点额头、左上角的学生会笔记本和右下角的纸飞机。\n\n纯代码绘制与实时交互，原生 4K、默认 60 FPS、无声音及联网请求。可调人物动作、背景动态、鼠标与帧率。建议 16:9 横屏。\n\n《学生会也有洞！》非官方同人。薇纷芳橙 · 橙酱主创 × Grace（AI）协作。原作及角色权利归原权利人所有。",
+  "type": "web",
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "general": {
+    "properties": {
+      "motion": {
+        "order": 101,
+        "text": "人物动作强度 (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 125,
+        "value": 100,
+        "editable": true,
+        "index": 1
+      },
+      "environment": {
+        "order": 102,
+        "text": "文具、视差与拟声字 (%)",
+        "type": "slider",
+        "min": 0,
+        "max": 120,
+        "value": 85,
+        "editable": true,
+        "index": 2
+      },
+      "mouse": {
+        "order": 103,
+        "text": "视线追踪与左键互动",
+        "type": "bool",
+        "value": true,
+        "index": 3
+      },
+      "fps": {
+        "order": 104,
+        "text": "帧率上限",
+        "type": "combo",
+        "value": "60",
+        "options": [
+          {
+            "label": "60 FPS",
+            "value": "60"
+          },
+          {
+            "label": "48 FPS",
+            "value": "48"
+          },
+          {
+            "label": "30 FPS",
+            "value": "30"
+          },
+          {
+            "label": "24 FPS",
+            "value": "24"
+          },
+          {
+            "label": "15 FPS",
+            "value": "15"
+          }
+        ],
+        "index": 4
+      }
+    }
+  },
+  "contentrating": "Everyone",
+  "ratingsex": "none",
+  "ratingviolence": "none",
+  "tags": [
+    "Anime"
+  ],
+  "version": 1
+}

@@ -1,0 +1,6 @@
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background-color:#acf1e7}
+body{background-image:url("../poster.jpg");background-repeat:no-repeat;background-position:50% 50%;background-size:cover}
+body.loaded{background-image:none}
+#art{display:block;position:absolute;inset:0;width:100%;height:100%;visibility:hidden;user-select:none}
+.loaded #art{visibility:visible}
+@media (max-aspect-ratio:4/3){body{background-position:68% 50%}}
