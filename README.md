@@ -2,6 +2,8 @@
 
 **[下载 Wallpaper Engine 壁纸 ZIP](https://github.com/QIUYBAF/arisu-is-watching-you/releases/download/v5.0.0/Arisu_Is_Watching_You_WE_V5.zip)**　·　[发行说明和校验值](https://github.com/QIUYBAF/arisu-is-watching-you/releases/tag/v5.0.0)　·　[画笔源码](Arisu-V5/art)　·　[交互源码](Arisu-V5/live)
 
+[Steam 创意工坊 · 3857452869](https://steamcommunity.com/sharedfiles/filedetails/?id=3857452869) 已提交，作者页面显示正在等待审核。审核通过前请用上方 ZIP。
+
 鼠标想从她眼前溜过去。照井有栖慢了半拍才转动眼睛，接着，嘴角动了一下。
 
 ![托腮的照井有栖望向光标，纸飞机从画面右下角飞过](Arisu-V5/poster.jpg)
@@ -44,10 +46,10 @@ npm run release
 - `npm run poster` 可选，更新两个 JPEG。更改原画后在构建前执行。
 - `npm run build` 离线执行绘制函数，在 `dist/Arisu-V5` 内生成缓存。开发依赖的首次安装需要联网。
 - `npm test` 在离线浏览器测试悬停、五个点击区、属性、暂停恢复、4K 尺寸及演示首尾。也可运行 `node tools/check.cjs <解压后的项目目录>`。
-- `npm run zip` 只打包壁纸运行文件。上面三步合并为 `npm run release`。浏览器版本和字体栅格化等环境差异可能影响生成字节，下载校验值仅对应发行包。
+- `npm run zip` 只打包壁纸运行文件。构建、测试、打包三步合并为 `npm run release`。浏览器版本和字体栅格化等环境差异可能影响生成字节，下载校验值仅对应发行包。
 
 ## 署名与使用范围
 
-本作是《学生会也有洞！》（生徒会にも穴はある！）的非官方同人创作。原作及角色权利归むちまろ及相应权利人所有。作品与原作者、出版社和动画制作方无官方关联。
+本作是[《学生会也有洞！》（生徒会にも穴はある！）](https://shonenmagazine.com/info/entry/seitokai_14/)的非官方同人创作。原作及角色权利归むちまろ及相应权利人所有。作品与原作者、出版社和动画制作方无官方关联。
 
 仅对作者有权授权的原创程序代码采用 [MIT 许可](LICENSE)。许可不涵盖角色设计、原作、插画美术表达、渲染图、标识、音视频或其他第三方内容。不能据此取得这些内容的再发行或商业使用授权。Playwright 等工具按其各自许可使用。仓库与壁纸不包含原番片段、音乐、剪辑工程或个人素材。
