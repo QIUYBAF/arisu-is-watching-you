@@ -5,7 +5,7 @@ const {launch,root,files,out}=require('./browser.cjs');
 const dir=path.resolve(process.argv[2]||out);
 async function run(){
  const meta=JSON.parse(fs.readFileSync(path.join(dir,'project.json'),'utf8'));
- assert.equal(meta.type,'web');assert.equal(meta.file,'index.html');
+ assert.equal(String(meta.type).toLowerCase(),'web');assert.equal(meta.file,'index.html');
  for(const file of files)assert.ok(fs.statSync(path.join(dir,file)).size>0,file);
  const br=await launch(),errors=[],net=[];
  try{

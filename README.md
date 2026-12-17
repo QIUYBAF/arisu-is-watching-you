@@ -2,7 +2,7 @@
 
 **[下载 Wallpaper Engine 壁纸 ZIP](https://github.com/QIUYBAF/arisu-is-watching-you/releases/download/v5.0.0/Arisu_Is_Watching_You_WE_V5.zip)**　·　[发行说明和校验值](https://github.com/QIUYBAF/arisu-is-watching-you/releases/tag/v5.0.0)　·　[画笔源码](Arisu-V5/art)　·　[交互源码](Arisu-V5/live)
 
-[Steam 创意工坊 · 3857452869](https://steamcommunity.com/sharedfiles/filedetails/?id=3857452869) 已提交，作者页面显示正在等待审核。审核通过前请用上方 ZIP。
+[Steam 创意工坊 · 3857452869](https://steamcommunity.com/sharedfiles/filedetails/?id=3857452869) 已开放订阅。使用 Wallpaper Engine 时可直接订阅，也可下载 ZIP 手动导入。
 
 鼠标想从她眼前溜过去。照井有栖慢了半拍才转动眼睛，接着，嘴角动了一下。
 
@@ -12,6 +12,10 @@
 Web 壁纸 · 16∶9 · 最高 3840 × 2160 · 默认 60 FPS · 离线静音
 
 ## 放到桌面
+
+**从工坊安装**　[打开作品页](https://steamcommunity.com/sharedfiles/filedetails/?id=3857452869)，点击「订阅」，等 Steam 下载完成后在 Wallpaper Engine 里选择《有栖正在看着你》。
+
+**从 ZIP 安装**
 
 1. 下载上方 **`Arisu_Is_Watching_You_WE_V5.zip`**，完整解压。保留 `Arisu-V5` 下的目录结构。
 2. 在 Steam 中浏览 Wallpaper Engine 的本地文件。把整个 `Arisu-V5` 文件夹放进 `projects\myprojects\`。如果有同名项目，给新文件夹换个名字。
